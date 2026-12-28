@@ -1,0 +1,97 @@
+nombre,descripcion,tipo,unidad,valores_permitidos,codigo_faltante
+tipoentidad,Tipo institucional de la entidad convocante en SEACE,Categórica,Categoría,"Gobierno Regional, Gobierno Local, Gobierno Nacional, Otros",SIN_DATO
+entidad_departamento,Departamento de la sede institucional de la entidad convocante,Categórica,Categoría,25 departamentos del Perú,SIN_DATO
+tipo_compra_norm,Modalidad de compra normalizada,Categórica,Categoría,"Por procedimiento, Por paquete, Encargo, Otros",SIN_DATO
+objetocontractual,Objeto contractual del procedimiento,Categórica,Categoría,"BIEN, SERVICIO, OBRA, CONSULTORIA DE OBRA",SIN_DATO
+sistema_contratacion,Sistema de contratación legal aplicado,Categórica,Categoría,"Suma Alzada, Precios Unitarios, Esquema Mixto, Tarifas",SIN_DATO
+tipoprocesoseleccion_norm,Tipo de procedimiento de selección normalizado,Categórica,Categoría,"LICITACION PUBLICA, ADJUDICACION SIMPLIFICADA, LPA, SIE, CP, Otros",SIN_DATO
+regimen_legal,Régimen normativo vigente a la fecha de convocatoria,Categórica,Categoría,"TUO Ley N.° 30225, Ley N.° 32069",SIN_DATO
+unidad_medida,Unidad física o contractual del ítem convocado,Categórica,Categoría,"Unidad, Servicio, Global, Metro, Kilogramo, Otros",SIN_DATO
+paquete,Indicador de contratación agrupada por paquete,Categórica,Binaria texto,"SI, NO",SIN_DATO
+cubso_2d,Familia de 2 dígitos del Catálogo Único CUBSO,Categórica,Código 2d,00 a 99,SIN_DATO
+departamento_item,Departamento de ejecución del ítem en Macro Región Sur,Categórica,Categoría,"AREQUIPA, CUSCO, MOQUEGUA, PUNO, TACNA, APURIMAC",SIN_DATO
+es_entidad_centralizada_lima,Indicador de entidad con sede en Lima que ejecuta en SUR-6,Numérica binaria,"Indicador {0,1}","0, 1",
+es_modalidad_abreviada_o_as,Indicador de Adjudicación Simplificada o LP Abreviada,Numérica binaria,"Indicador {0,1}","0, 1",
+codigoitem_missing_estructural,Indicador de ausencia estructural de código CUBSO del ítem,Numérica binaria,"Indicador {0,1}","0, 1",
+n_items_proceso_t0,"Número total de ítems publicados en la convocatoria en t0,A",Numérica entera,Ítems,>= 1,
+nro_convocatoria_proceso,Número secuencial de convocatoria del expediente,Numérica entera,Número,>= 1,
+es_reconvocatoria,Indicador de segunda o posterior convocatoria del proceso,Numérica binaria,"Indicador {0,1}","0, 1",
+mes_conv,Mes calendario de publicación de la convocatoria,Numérica entera,Mes,1 a 12,
+trimestre_conv,Trimestre calendario de la convocatoria,Numérica entera,Trimestre,1 a 4,
+dia_semana_conv,"Día de la semana de publicación (0=Lunes, 6=Domingo)",Numérica entera,Día,0 a 6,
+es_diciembre_cierre,Indicador de convocatoria publicada en cierre fiscal (diciembre),Numérica binaria,"Indicador {0,1}","0, 1",
+es_q4_cierre,Indicador de convocatoria publicada en cuarto trimestre,Numérica binaria,"Indicador {0,1}","0, 1",
+es_monto_publico_t0,"Indicador de monto referencial legalmente público en t0,A",Numérica binaria,"Indicador {0,1}","0, 1",
+log_monto_obra_t0,Logaritmo del valor referencial público (obras/consultorías),Numérica continua,log10(PEN),> 0 (NULL en bienes/servicios reservados),
+ocds_matched,Coincidencia exacta del procedimiento con registro OCDS,Numérica binaria,"Indicador {0,1}","0, 1",
+tiene_cui_projectid,Vinculación del procedimiento con Código Único de Inversiones,Numérica binaria,"Indicador {0,1}","0, 1",
+n_docs_ocds_hasta_t0A,"Cantidad de documentos publicados en OCDS hasta t0,A",Numérica entera,Documentos,>= 0,
+tiene_resumen_ejecutivo_t0A,"Existencia de resumen ejecutivo publicado en t0,A",Numérica binaria,"Indicador {0,1}","0, 1",
+tiene_viabilidad_pre_t0,"Existencia de viabilidad Invierte.pe previa a t0,A",Numérica binaria,"Indicador {0,1}","0, 1",
+log_monto_viable_pre_t0,"Logaritmo del monto viable Invierte.pe previo a t0,A",Numérica continua,log10(PEN),>= 0,
+dias_desde_viabilidad_t0,"Días transcurridos desde la viabilidad hasta t0,A",Numérica continua,Días,>= 0,
+cgr_informes_previos_cui,"Informes de control CGR asociados al CUI previos a t0,A",Numérica entera,Informes,>= 0,
+ent_n_maduros_prev_t0,"Procesos maduros (H=180d) de la entidad previos a t0,A",Numérica entera,Ítems,>= 0,
+ent_tasa_nulidad_prev_t0,Tasa histórica de nulidad de la entidad estrictamente pre-t0,Numérica continua,"Proporción [0,1]",0.0 a 1.0,
+ent_tasa_desierto_prev_t0,Tasa histórica de desiertos de la entidad pre-t0,Numérica continua,"Proporción [0,1]",0.0 a 1.0,
+ent_sin_historia_madura_t0,"Indicador de entidad sin historial maduro previo a t0,A",Numérica binaria,"Indicador {0,1}","0, 1",
+ent_carga_conv_90d_t0,Número de convocatorias de la entidad en los 90 días previos,Numérica entera,Procesos,>= 0,
+mkt_n_maduros_prev_t0,Procesos maduros previos en el mismo mercado CUBSO/depto,Numérica entera,Ítems,>= 0,
+mkt_tasa_nulidad_prev_t0,Tasa histórica de nulidad del mercado pre-t0,Numérica continua,"Proporción [0,1]",0.0 a 1.0,
+mkt_tasa_desierto_prev_t0,Tasa histórica de desiertos del mercado pre-t0,Numérica continua,"Proporción [0,1]",0.0 a 1.0,
+ent_n_adj_prev_t0,"Adjudicaciones previas de la entidad antes de t0,A",Numérica entera,Contratos,>= 0,
+ent_tasa_postor_unico_prev_t0,Proporción histórica de adjudicaciones con postor único,Numérica continua,"Proporción [0,1]",0.0 a 1.0,
+ent_media_postores_prev_t0,Promedio histórico de postores por proceso de la entidad,Numérica continua,Postores,>= 0,
+postor_hist_no_observado,Indicador de ausencia de historial de postores pre-t0,Numérica binaria,"Indicador {0,1}","0, 1",
+ent_tasa_consorcio_prev_t0,Proporción histórica de adjudicaciones en consorcio,Numérica continua,"Proporción [0,1]",0.0 a 1.0,
+ent_ratio_adj_ref_prev_t0,Razón media monto adjudicado / monto referencial pre-t0,Numérica continua,Razón,>= 0,
+ent_hhi_proveedores_prev_t0,Índice Herfindahl-Hirschman de concentración de proveedores,Numérica continua,"HHI [0,1]",0.0 a 1.0,
+ent_n_cd_prev_t0,Número de contrataciones directas previas de la entidad,Numérica entera,Contratos,>= 0,
+ent_ratio_cd_prev_t0,Proporción de contrataciones directas sobre total previo,Numérica continua,"Proporción [0,1]",0.0 a 1.0,
+ent_n_pron_prev_t0,Pronunciamientos previos del OSCE sobre la entidad,Numérica entera,Pronunciamientos,>= 0,
+ent_n_penalidades_prev_t0,Penalidades contractuales históricas de la entidad pre-t0,Numérica entera,Penalidades,>= 0,
+ent_frac_ganadores_sancionados_prev_t0,Fracción de ganadores previos con sanción RNP previa a t0,Numérica continua,"Proporción [0,1]",0.0 a 1.0,
+ent_frac_ganadores_penalizados_prev_t0,Fracción de ganadores previos con penalidades pre-t0,Numérica continua,"Proporción [0,1]",0.0 a 1.0,
+rnp_frac_prov_comparten_socio_prev_t0,Fracción de proveedores con socios compartidos (HMAC-SHA256),Numérica continua,"Proporción [0,1]",0.0 a 1.0,
+rnp_max_grado_socio_prev_t0,Grado máximo de conectividad societaria en grafo RNP pre-t0,Numérica entera,Enlaces,>= 0,
+rnp_mediana_antiguedad_dias_prev_t0,Mediana de antigüedad societaria de proveedores pre-t0,Numérica continua,Días,>= 0,
+sunat_frac_prov_misma_dir_prev_t0,Fracción de proveedores con coincidencia domiciliaria SUNAT,Numérica continua,"Proporción [0,1]",0.0 a 1.0,
+sunat_media_anexos_prev_t0,Media de establecimientos anexos SUNAT de ganadores previos,Numérica continua,Anexos,>= 0,
+siaf_log_pim_t_menos_1,Logaritmo del Presupuesto Institucional Modificado (año t-1),Numérica continua,log10(PEN),>= 0,
+siaf_ratio_devengado_pim_t_menos_1,Ratio de ejecución devengado / PIM del año fiscal t-1,Numérica continua,Proporción,>= 0,
+siaf_ratio_pim_pia_t_menos_1,Ratio de modificación presupuestal PIM / PIA en t-1,Numérica continua,Razón,>= 0,
+siaf_avance_devengado_meses_prev,Avance acumulado de ejecución devengada en meses previos,Numérica continua,Proporción,>= 0,
+siaf_no_observado,Indicador de ausencia de cruce presupuestal SIAF en t-1,Numérica binaria,"Indicador {0,1}","0, 1",
+y_nulidad,Variable objetivo binaria: ítem declarado nulo (1) frente a no nulo/desierto (0),Numérica binaria,"Indicador {0,1}","0, 1",No permitido
+monto_item_soles,Monto referencial del ítem en soles (crudo CONOSCE),Numérica continua,Soles (PEN),> 0,
+log10_monto_item,Transformación log10 del monto referencial positivo del ítem,Numérica continua,log10(PEN),> 0,
+flag_monto_atipico_iqr3,"Bandera sin borrado: monto > Q3 + 3*IQR (1,294,020.50 PEN)",Numérica binaria,"Indicador {0,1}","0, 1",0
+flag_post_ley32069,Bandera sin borrado: convocatoria >= 2025-04-22 (Ley N.° 32069),Numérica binaria,"Indicador {0,1}","0, 1",0
+flag_censura_h180d,Bandera sin borrado: convocatoria > 2025-05-30 (horizonte H=180d),Numérica binaria,"Indicador {0,1}","0, 1",0
+incluido_analisis_primario,Indicador a priori de inclusión en el análisis principal homogéneo,Numérica binaria,"Indicador {0,1}","0, 1",0
+clave_item,Identificador único compuesto del ítem (codigoconvocatoria_norm + '_' + n_item_norm),Texto clave,Código,Cadena única no vacía,No permitido
+codigoconvocatoria_norm,Código normalizado del procedimiento de convocatoria en CONOSCE,Texto clave,Código,Dígitos sin decimales,No permitido
+n_item_norm,Número secuencial normalizado del ítem dentro de la convocatoria,Texto clave,Código,Entero >= 1 como texto,No permitido
+fuente_archivo,Nombre del archivo crudo Excel de origen en datos/crudos/,Categórica,Nombre de archivo,CONOSCE_NULOS/DESIERTOS2023–2025_0.xlsx,No permitido
+fecha_convocatoria_dt,Fecha de publicación de la convocatoria convertida a formato ISO 8601,Fecha,AAAA-MM-DD,2023-01-01 a 2025-12-31,NaT
+anio_conv,Año calendario extraído de fecha_convocatoria_dt,Numérica entera,Año,2023 a 2025,NA
+bloque_ym,Bloque año-mes empleado para agrupamiento y block bootstrap mensual,Categórica temporal,AAAA-MM,2023-01 a 2025-12,SIN_FECHA
+departamento_item_norm,Departamento de ejecución del ítem normalizado en mayúsculas sin tildes,Categórica,Departamento,"AREQUIPA, CUSCO, MOQUEGUA, PUNO, TACNA, APURIMAC",No permitido
+entidad_ruc_norm,RUC normalizado de la entidad pública convocante (11 dígitos),Texto clave,RUC,11 dígitos,SIN_DATO
+entidad_depto_sede,Departamento de la sede institucional obtenido de entidades_contratantes.csv,Categórica,Departamento,25 departamentos del Perú,NA
+tipoentidad_norm,Tipo institucional normalizado de la entidad convocante,Categórica,Categoría,"GOBIERNO LOCAL, GOBIERNO REGIONAL, GOBIERNO NACIONAL, OTROS",VACÍO
+objetocontractual_norm,Objeto contractual normalizado en mayúsculas sin tildes,Categórica,Categoría,"BIEN, SERVICIO, OBRA, CONSULTORIA DE OBRA",VACÍO
+tipoproceso_norm,Tipo de procedimiento de selección normalizado en mayúsculas sin tildes,Categórica,Categoría,"LICITACION PUBLICA, ADJUDICACION SIMPLIFICADA, LPA, SIE, CP, OTROS",VACÍO
+sistema_contratacion_norm,Sistema de contratación legal normalizado en mayúsculas sin tildes,Categórica,Categoría,"SUMA ALZADA, PRECIOS UNITARIOS, ESQUEMA MIXTO, TARIFAS",VACÍO
+es_lp_clasica,Indicador binario de procedimiento igual a LICITACION PUBLICA,Numérica binaria,"Indicador {0,1}","0, 1",0
+es_as_o_lpa,Indicador binario de Adjudicación Simplificada o Licitación Pública Abreviada,Numérica binaria,"Indicador {0,1}","0, 1",0
+desc_item_len,"Longitud en caracteres de la descripción textual del ítem en t0,A",Numérica entera,Caracteres,>= 0,0
+desc_proc_len,"Longitud en caracteres de la descripción textual del procedimiento en t0,A",Numérica entera,Caracteres,>= 0,0
+ent_n_prev_t0,"Conteo acumulado de registros previos de la entidad antes de t0,A en el subconjunto reproducible",Numérica entera,Ítems,>= 0,0
+ent_sin_historia_t0,"Indicador binario de entidad sin registros previos antes de t0,A en el subconjunto reproducible",Numérica binaria,"Indicador {0,1}","0, 1",0
+flag_fecha_invalida,Bandera sin borrado: fecha_convocatoria nula o no parseable,Numérica binaria,"Indicador {0,1}","0, 1",0
+flag_monto_faltante,Bandera sin borrado: monto_referencial_item_soles nulo,Numérica binaria,"Indicador {0,1}","0, 1",0
+flag_monto_no_positivo,Bandera sin borrado: monto_referencial_item_soles <= 0 o faltante,Numérica binaria,"Indicador {0,1}","0, 1",0
+flag_duplicado_clave,Bandera sin borrado: clave_item y estado y_nulidad duplicados,Numérica binaria,"Indicador {0,1}","0, 1",0
+flag_entidad_lima,Bandera sin borrado: entidad con sede en Lima que ejecuta en SUR-6,Numérica binaria,"Indicador {0,1}","0, 1",0
+motivo_exclusion_apriori,Motivo textual a priori por el que un registro queda fuera del análisis primario,Categórica,Etiqueta,ninguno o lista separada por ';',ninguno

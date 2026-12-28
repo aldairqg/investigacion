@@ -1,0 +1,7 @@
+analisis,prueba_o_modelo,n,estimacion,ic95_lo,ic95_hi,tamano_efecto_nombre,tamano_efecto,p_valor,conclusion
+Supuesto_Normalidad_log10_monto,D'Agostino-Pearson K2,11879,3453.6467,,,Asimetría / Rechazo normalidad,1.5184,0.000e+00,Se rechaza normalidad (p < 0.001); justifica pruebas no paramétricas y block bootstrap.
+Supuesto_Homocedasticidad_log10_monto,Levene (mediana),11879,536.8227,,,Razón IQR (Nulo/Desierto),1.639,3.418e-116,Heterocedasticidad significativa; se usa inferencia robusta no paramétrica.
+Contraste_Monto_Nulos_vs_Desiertos,Mann-Whitney U + Bootstrap 1000,11879,0.19576,0.15571,0.24266,Correlación biserial de rangos (r_rb),0.23813,1.226e-90,Los ítems declarados nulos presentan montos referenciales medianos significativamente mayores que los desiertos.
+Contraste_Proporcion_Nulidad_LP_vs_AS,Chi-cuadrado + IC Wilson 95 %,8714,0.23199,0.19103,0.27279,h de Cohen,0.48552,4.137e-52,"LP Clásica (48.88%, IC95% [45.77%, 52.00%]) concentra mayor proporción de nulidad que AS (25.69%)."
+OOT_GBDT_Calibrado_vs_Heuristica,HistGBDT (Platt) vs Tasa Entidad pre-t0,4125,0.57236,0.53872,0.61706,Delta AP (GBDT - Heurística) / Lift@5%,0.11426,0.00000,"GBDT calibrado (AP=0.5724, AUC=0.7232, Lift@5%=2.91x) supera a la heurística univariada (AP=0.4581)."
+OOT_GBDT_Calibrado_vs_LogReg_L2,HistGBDT (Platt) vs LogisticRegression L2,4125,-0.04791,-0.07288,-0.01567,Delta AP (GBDT - LR),-0.04791,0.00800,GBDT calibrado alcanza AP=0.5724 (ECE=0.0832) frente a LR L2 AP=0.6203 (ECE=0.0544).

@@ -1,0 +1,9 @@
+eslabon,descripcion_cta,estado,evidencia_concreta
+E1,"Problema, pregunta y estado del arte verificable",Íntegro,evidencias/B1_matriz_antecedentes.csv (14 fuentes); evidencias/B1_estado_del_arte.md; evidencias/B1_verificacion.png
+E2,"Objetivos, hipótesis y operacionalización de variables",Íntegro,evidencias/B2_diccionario_datos.csv (96 variables: 42/42 de B5 + 54 censales); evidencias/B4_diseno_experimental.md (HE1–HE3 y OE4)
+E3,"Instrumento, protocolo anti-fuga y metadatos FAIR",Parcial,evidencias/B2_validez_confiabilidad.md; evidencias/B2_ficha_FAIR.md (pendiente: OCR masivo en Alfresco y codificación ciega Anexo B)
+E4,"Recolección, integridad de datos crudos (SHA-256) y ética",Íntegro,evidencias/B3_hashes_crudos.txt (9 archivos intactos); evidencias/B3_ficha_recoleccion.md; evidencias/B3_plan_proteccion_datos.md
+E5,"Preparación tidy, marcado de anomalías sin borrado y bitácora",Íntegro,"repositorio_sis233/B5_preparar_analizar.py (commit 6d79e5cf40a2); evidencias/B5_datos_procesados.csv (15,873 filas); evidencias/B5_bitacora.csv"
+E6,"Ejecución limpia, inferencia con IC 95 % / efecto y sensibilidad",Íntegro,evidencias/B4_ejecucion_limpia.md; evidencias/B4_resultados_brutos.csv (15 filas); evidencias/B5_resultados.csv; evidencias/B5_sensibilidad.csv
+E7,Visualización reproducible e interpretación trazable,Íntegro,repositorio_sis233/B6_generar_figuras.py (commit 439a1316cf84); evidencias/B6_fig1.png; evidencias/B6_fig2.png; evidencias/B6_trazabilidad.csv
+E8,"Síntesis argumentativa, manuscrito, IA y repositorio replicable",Parcial,evidencias/B7_matriz_objetivo_hallazgo.csv; evidencias/B7_discusion_conclusiones.md; evidencias/B8_metodos.md; repositorio_sis233/README.md (pendiente: publicación remota en GitHub y firma manual)

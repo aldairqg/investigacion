@@ -1,0 +1,6 @@
+escenario,n_train,n_test,pos_test,prevalencia_test,ap_gbdt,ap_gbdt_ci95_lo,ap_gbdt_ci95_hi,auc_gbdt,ap_heur,delta_ap_gbdt_vs_heur,delta_ap_vs_base,lift_at_5_gbdt,ece_gbdt,cambia_conclusion
+Base_TUO_Ley30225_SUR6,7757,4125,1163,0.28194,0.57236,0.53872,0.61706,0.72322,0.4581,0.11426,0.0,2.91,0.08315,No (GBDT mantiene superioridad sobre heurística)
+Alt1_Incluir_Post_Ley32069,7757,8114,2095,0.2582,0.43774,0.36595,0.52805,0.66271,0.41018,0.02756,-0.13462,2.413,0.11297,No (GBDT mantiene superioridad sobre heurística)
+Alt2_Winsorizar_Montos_P99,7757,4125,1163,0.28194,0.57621,0.54459,0.61838,0.72584,0.4581,0.11811,0.00385,2.944,0.08361,No (GBDT mantiene superioridad sobre heurística)
+Alt3_Excluir_Outliers_IQR3,7051,3674,886,0.24115,0.45263,0.39141,0.52832,0.67772,0.41394,0.03868,-0.11973,2.817,0.09879,No (GBDT mantiene superioridad sobre heurística)
+Alt4_Sin_Entidades_Lima,7326,3782,1112,0.29402,0.57869,0.54176,0.62302,0.71604,0.46235,0.11633,0.00633,2.807,0.07992,No (GBDT mantiene superioridad sobre heurística)
